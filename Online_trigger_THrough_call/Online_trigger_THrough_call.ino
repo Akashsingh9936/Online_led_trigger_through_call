@@ -1,9 +1,11 @@
+#include <Arduino.h>
+
 #define RXD2 16
 #define TXD2 17
 #define LED_PIN 26
 
-String number1 = "write_your_mob_no_1";
-String number2 = "write_your_mob_no_2";
+String number1 = "+919456733311";
+String number2 = "+917599030085";
 
 String buffer = "";
 
